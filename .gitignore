@@ -1,0 +1,13 @@
+# Environments
+venv/
+.env
+
+# Data files (DuckDB databases and raw CSV/JSON dumps)
+*.db
+*.csv
+*.json
+data/
+
+# Python cache
+__pycache__/
+*.pyc

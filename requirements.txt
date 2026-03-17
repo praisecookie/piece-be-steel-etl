@@ -1,0 +1,9 @@
+# API Requests & Data Manipulation
+requests==2.31.0
+pandas==2.2.0
+
+# Database & SQL Engine
+duckdb==0.10.0
+
+# Security / Environment Variables
+python-dotenv==1.0.1
